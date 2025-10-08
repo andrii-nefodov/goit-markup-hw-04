@@ -316,13 +316,9 @@ img {
   padding-bottom: 8px;
 }
 
-.wrapper-socials {
+.team-socials {
   display: flex;
   justify-content: center;
-}
-
-.socials {
-  display: flex;
   gap: 24px;
 }
 
@@ -340,6 +336,11 @@ img {
   border-radius: 50%;
   background-color: #4d5ae5;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.socials-link:hover,
+.socials-link:focus {
+  background-color: #404bbf;
 }
 
 .socials-icon {
